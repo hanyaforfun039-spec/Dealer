@@ -5,7 +5,7 @@
   "salesName": "tim kami",
   "whatsapp": "6282181187989",
   "phoneDisplay": "0821-8118-7989",
-  "waDefault": "Halo, saya mau tanya tentang OMODA 04 EV di Semarang.",
+  "waDefault": "Halo, saya mau tanya tentang OMODA O4 EV di Semarang.",
   "address": {
     "street": "Jl. Madukoro Raya No. 4-5, Tawangsari, Kec. Semarang Barat",
     "locality": "Semarang",
@@ -27,10 +27,10 @@
   },
   "seo": {
     "titleSuffix": "OMODA Semarang",
-    "defaultDescription": "Dealer resmi OMODA di Semarang, bagian dari Sun Motor Group. Informasi OMODA 04 EV, reward pre-order, test drive, kredit, dan layanan purna jual.",
+    "defaultDescription": "Dealer resmi OMODA di Semarang, bagian dari Sun Motor Group. Informasi OMODA O4 EV, reward pre-order, test drive, kredit, dan layanan purna jual.",
     "locale": "id_ID",
-    "judulBeranda": "OMODA Semarang - Dealer Resmi OMODA 04 EV",
-    "deskripsiBeranda": "Dealer resmi OMODA di Semarang. Kenali OMODA 04 EV, klaim reward pre-order untuk 1.000 pemesan pertama, dan jadwalkan test drive di showroom Madukoro.",
+    "judulBeranda": "OMODA Semarang - Dealer Resmi OMODA O4 EV",
+    "deskripsiBeranda": "Dealer resmi OMODA di Semarang. Kenali OMODA O4 EV, klaim reward pre-order untuk 1.000 pemesan pertama, dan jadwalkan test drive di showroom Madukoro.",
     "deskripsiTentang": "Profil Dealer Resmi OMODA Semarang: showroom, layanan penjualan dan purna jual, area yang dilayani di Jawa Tengah, serta lokasi dan jam operasional.",
     "modelPembuka": "resmi di Semarang.",
     "modelPenutup": "Lihat spesifikasi lengkap, pilihan warna, dan galeri fotonya di sini."
@@ -71,8 +71,8 @@
   "event": {
     "aktif": true,
     "eyebrow": "Pameran",
-    "judul": "Harga OMODA 04 Dirilis di GAIKINDO Auto Week 2026",
-    "teks": "Harga resmi OMODA 04 EV diumumkan di GAIKINDO Auto Week 2026. Semarang kebagian 25-29 November di 23 Mall. Tinggalkan nomor Anda, kami kabari begitu angkanya keluar.",
+    "judul": "Harga OMODA O4 Dirilis di GAIKINDO Auto Week 2026",
+    "teks": "Harga resmi OMODA O4 EV diumumkan di GAIKINDO Auto Week 2026. Semarang kebagian 25-29 November di 23 Mall. Tinggalkan nomor Anda, kami kabari begitu angkanya keluar.",
     "gambar": "/gaw-2026-semarang.webp",
     "lebar": 1000,
     "tinggi": 1415,
@@ -86,12 +86,12 @@
         "nilai": "20-29 November 2026, ICE BSD City Tangerang"
       },
       {
-        "label": "OMODA 04",
+        "label": "OMODA O4",
         "nilai": "Harga resmi diumumkan di pameran ini"
       }
     ],
     "ctaLabel": "Kabari Saya Saat Harga Keluar",
-    "ctaPesan": "Halo, saya mau dikabari begitu harga resmi OMODA 04 EV diumumkan di GAIKINDO Auto Week 2026. Mohon dicatat nomor saya."
+    "ctaPesan": "Halo, saya mau dikabari begitu harga resmi OMODA O4 EV diumumkan di GAIKINDO Auto Week 2026. Mohon dicatat nomor saya."
   },
   "layanan": [
     {
@@ -163,7 +163,7 @@
       "jawab": "Konsultasi produk, test drive, simulasi kredit, tukar tambah, pemesanan unit, pengurusan dokumen, sampai servis berkala dan klaim garansi setelah kendaraan diterima."
     },
     {
-      "tanya": "Reward pre-order OMODA 04 EV berlaku sampai kapan?",
+      "tanya": "Reward pre-order OMODA O4 EV berlaku sampai kapan?",
       "jawab": "Reward tertinggi berlaku untuk 1.000 pemesan pertama secara nasional dan berkurang pada tingkatan berikutnya. Karena kuotanya nasional, sisa kuota berubah sewaktu-waktu; sebaiknya dikonfirmasi lebih dulu sebelum memesan."
     },
     {
