@@ -167,11 +167,11 @@ const remah = {
 
           <div class="btn-row--tegak">
             <a class="btn btn--dark"
-               href={waLink(sedangPreOrder(car) ? pesanPreOrder(car.namaPendek) : pesanPenawaran(car.namaPendek))}
+               href={waLink(sedangPreOrder(car) ? pesanPreOrder(car.nama) : pesanPenawaran(car.nama))}
                target="_blank" rel="noopener">
               {sedangPreOrder(car) ? `Pre-Order ${car.namaPendek}` : 'Minta Penawaran'}
             </a>
-            <a class="btn btn--ghost" href={waLink(pesanTestDrive(car.namaPendek))} target="_blank" rel="noopener">
+            <a class="btn btn--ghost" href={waLink(pesanTestDrive(car.nama))} target="_blank" rel="noopener">
               Test Drive
             </a>
           </div>
@@ -189,7 +189,7 @@ const remah = {
 
   <section class="actions">
     <div class="wrap">
-      <a class="action" href={waLink(pesanPenawaran(car.namaPendek))} target="_blank" rel="noopener">
+      <a class="action" href={waLink(pesanPenawaran(car.nama))} target="_blank" rel="noopener">
         <h2 class="action__title">Minta Penawaran</h2>
         <p class="action__sub">Harga, alokasi unit, dan skema pembayaran untuk {car.nama}.</p>
       </a>
