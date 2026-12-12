@@ -6,9 +6,9 @@
     "kategori": "SUV Listrik",
     "powertrain": "ev",
     "status": "pre-order",
-    "tagline": "Cyber Mecha Design dengan jangkauan 553 km sekali cas.",
-    "hargaOtr": null,
-    "hargaCatatan": "Harga OTR Semarang diumumkan menjelang peluncuran resmi.",
+    "tagline": "Cyber Mecha Design dengan AI Smart Cockpit. Dua pilihan jangkauan, 400 km dan 600 km, dengan harga OTR yang sudah resmi.",
+    "hargaOtr": 344900000,
+    "hargaCatatan": "Harga OTR resmi: Rp 344.900.000 untuk jangkauan 400 km dan Rp 374.900.000 untuk 600 km. Pre-order dibuka — pemesanan sekarang mengamankan alokasi unit beserta bonusnya.",
     "gambar": {
       "thumbnail": "/omoda-04-cutout.webp",
       "heroDesktop": "/hero-banner-desktop.webp",
@@ -33,12 +33,25 @@
     },
     "highlight": [
       "Cyber Mecha Design",
-      "Jangkauan 553 km (NEDC)",
+      "Pilihan jangkauan 400 km & 600 km",
       "AI Smart Cockpit",
       "Fast charging DC",
       "Paket ADAS berkendara"
     ],
     "specs": [
+      {
+        "kategori": "Varian & Harga OTR",
+        "items": [
+          {
+            "label": "O4 EV 400 km",
+            "value": "Rp 344.900.000"
+          },
+          {
+            "label": "O4 EV 600 km",
+            "value": "Rp 374.900.000"
+          }
+        ]
+      },
       {
         "kategori": "Motor & Performa",
         "items": [
@@ -61,11 +74,11 @@
         "items": [
           {
             "label": "Kapasitas Baterai",
-            "value": "65,05 kWh (LFP)"
+            "value": "LFP, dua pilihan kapasitas"
           },
           {
-            "label": "Jarak Tempuh (NEDC)",
-            "value": "553 km"
+            "label": "Jarak Tempuh",
+            "value": "400 km / 600 km"
           },
           {
             "label": "Pengisian Cepat",
@@ -111,7 +124,7 @@
       },
       {
         "tanya": "Berapa jarak tempuh sekali pengisian penuh?",
-        "jawab": "553 km berdasarkan pengukuran NEDC. Angka nyata di jalan menyesuaikan gaya berkendara, beban, dan penggunaan pendingin kabin."
+        "jawab": "400 km atau 600 km, tergantung varian yang dipilih. Angka nyata di jalan menyesuaikan gaya berkendara, beban, dan penggunaan pendingin kabin."
       },
       {
         "tanya": "Apakah harga OTR Semarang sudah keluar?",
@@ -135,7 +148,7 @@
       },
       {
         "tanya": "Bagaimana kalau baterai habis di tengah jalan?",
-        "jawab": "Jangkauannya 553 km NEDC, dan angka nyata di jalan biasanya lebih rendah tergantung gaya berkendara, beban, serta pemakaian AC. Kami sarankan mengisi ketika tersisa sekitar 20 persen. Kami akan bantu memetakan lokasi pengisian di rute yang sering Anda lalui sebelum Anda membeli."
+        "jawab": "Jangkauannya 400 km atau 600 km tergantung varian, dan angka nyata di jalan biasanya lebih rendah tergantung gaya berkendara, beban, serta pemakaian AC. Kami sarankan mengisi ketika tersisa sekitar 20 persen. Kami akan bantu memetakan lokasi pengisian di rute yang sering Anda lalui sebelum Anda membeli."
       },
       {
         "tanya": "Berapa lama garansi baterainya?",
@@ -144,9 +157,9 @@
     ],
     "angka": [
       {
-        "nilai": "553",
+        "nilai": "400–600",
         "satuan": "km",
-        "label": "Jarak tempuh NEDC"
+        "label": "Pilihan jarak tempuh"
       },
       {
         "nilai": "218",
@@ -154,14 +167,14 @@
         "label": "Tenaga maksimum"
       },
       {
-        "nilai": "65,05",
-        "satuan": "kWh",
-        "label": "Kapasitas baterai"
-      },
-      {
         "nilai": "18",
         "satuan": "fitur",
         "label": "Paket ADAS"
+      },
+      {
+        "nilai": "2",
+        "satuan": "varian",
+        "label": "Pilihan jangkauan"
       }
     ],
     "warna": [
